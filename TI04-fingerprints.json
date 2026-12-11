@@ -1,0 +1,29 @@
+{
+  "profiles": [
+    {
+      "name": "HORUS",
+      "board": "H1Radio,ti04-708hp",
+      "kernel": {
+        "bytes": 4444160,
+        "sha256": "35441750f10ecd3b9b27aaca193ea42bee68b2ae7b9848b39f7cb591cd558081"
+      },
+      "rootfs": {
+        "bytes": 8869872,
+        "sha256": "a8912c5c4410d888395d76ffc66d7199baa3e298a5d365b09e6c9757837f2198"
+      }
+    },
+    {
+      "name": "BASEM",
+      "board": "mercury,ti04_708h_v2",
+      "kernel": {
+        "bytes": 4952064,
+        "sha256": "7658adfd5f60efff1cc638be71b2033ce72aa5fccffad9b60ef355a3df1d2698"
+      },
+      "rootfs": {
+        "bytes": 7498158,
+        "sha256": "bda6045d03d6008955d848f5e077ebadd83c6f1fda86510a792408a3f076b630"
+      }
+    }
+  ],
+  "uboot_sha256": "2d7028a2ef3d7cc4f3a8b90a254666d75ce81c4539702da22237e00924467178"
+}
